@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Generated from questions/*.md by build.py (Netlify runs it on deploy, see netlify.toml)
+public/questions.js
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Netlify CLI local state
+.netlify/
+
+# Unused Firebase config from the first hosting idea; the site deploys to Netlify
+firebase.json

@@ -1,0 +1,4 @@
+# Lets Netlify deploy straight from GitHub: it bundles the questions, then serves public/.
+[build]
+  command = "python3 build.py"
+  publish = "public"

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LADY QUEST ♥</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' shape-rendering='crispEdges'><path fill='%23ff2e4d' d='M4 2h4v2h4V2h4v2h2v6h-2v2h-2v2h-2v2h-2v2H10v-2H8v-2H6v-2H4v-2H2V4h2z'/></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="sky"></canvas>
+  <div class="crt"></div>
+
+  <!-- Title screen -->
+  <section class="screen" id="title-screen">
+    <canvas id="logo-heart" width="13" height="12"></canvas>
+    <h1>LADY<br /><span>QUEST</span></h1>
+    <div class="versions" id="versions" role="radiogroup" aria-label="Select quest version" hidden>
+      <p class="versions-label">SELECT QUEST</p>
+      <div class="version-list" id="version-list"></div>
+    </div>
+    <button class="press-start" id="start-btn" disabled>LOADING...</button>
+    <p class="error" id="load-error" hidden></p>
+    <p class="credits">© 2026 SMOLIVEIRA STUDIO</p>
+  </section>
+
+  <!-- Game screen -->
+  <section class="screen" id="game-screen" hidden>
+    <header class="hud">
+      <span>Q <span id="q-num">1</span>/<span id="q-total">1</span></span>
+      <div class="bar" id="timer-wrap"><div class="fill" id="timer-bar"></div></div>
+      <span>SCORE <span id="score" class="gold">000000</span></span>
+    </header>
+
+    <div class="dialog">
+      <div class="portrait"><canvas id="portrait" width="16" height="16"></canvas></div>
+      <div class="dialog-body">
+        <p class="speaker">CUPID <span class="tag" id="q-tag"></span></p>
+        <p class="dialog-text" id="question-text"></p>
+      </div>
+    </div>
+
+    <div class="options" id="options"></div>
+
+    <form class="open-answer" id="open-form" hidden>
+      <input id="open-input" autocomplete="off" placeholder="TYPE YOUR ANSWER" />
+      <button type="submit">OK</button>
+    </form>
+
+    <div class="feedback" id="feedback" hidden>
+      <p class="verdict" id="verdict"></p>
+      <p class="reaction" id="reaction"></p>
+      <p class="comment" id="comment"></p>
+      <button id="next-btn">NEXT ▶</button>
+    </div>
+  </section>
+
+  <!-- End screen -->
+  <section class="screen" id="end-screen" hidden>
+    <p class="end-title">YOUR RESULT</p>
+    <canvas id="result-card" role="img" aria-label="Your LADY QUEST result card"></canvas>
+    <div class="end-actions">
+      <button class="pixel-btn" id="share-btn">SHARE ♥</button>
+      <button class="pixel-btn alt" id="again-btn">PLAY AGAIN</button>
+    </div>
+  </section>
+
+  <script src="questions.js"></script>
+  <script src="quiz.js"></script>
+  <script src="script.js"></script>
+  <script src="card.js"></script>
+</body>
+</html>
